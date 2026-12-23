@@ -5,7 +5,7 @@ sudo yum-config-manager --add-repo https://rpm.releases.hashicorp.com/AmazonLinu
 sudo yum -y install terraform
 
 #------------install aws cli----------------
-curl "https://amazonaws.com" -o "awscliv2.zip"
-unzip awscliv2.zip
+curl -fL "https://amazonaws.com" -o "awscliv2.zip"
+unzip -q awscliv2.zip
 sudo ./aws/install
 
